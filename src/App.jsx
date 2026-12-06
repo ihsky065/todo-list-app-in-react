@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Button } from 'react-bootstrap'
 import 'bootstrap/dist/css/bootstrap.min.css'
 
-function ListUpTodo({todos}) {
+function ListUpTodo({todos, deleteTodo}) {
   return(
     <ul>
       {todos.map((todo, index) => {
