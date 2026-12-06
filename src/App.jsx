@@ -6,7 +6,7 @@ function ListUpTodo({todos}) {
   return(
     <ul>
       {todos.map((todo, index) => {
-        return <li key={index}>{todo}  <Button variant='danger' onClick={(event) => deleteTodo(event.target.value)}>Delete</Button>  </li>
+        return <li key={index}>{todo}  <Button variant='danger' onClick={() => deleteTodo(index)}>Delete</Button>  </li>
       })}
     </ul>
   )
