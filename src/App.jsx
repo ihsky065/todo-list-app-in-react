@@ -21,6 +21,11 @@ function App() {
     setNewTodos("")
   }
 
+  function deleteTodo (index) {
+    const filterArray = todos.filter((_, i) => i !== index);
+    setTodos(filterArray);
+  }
+
   return(
     <>
     <div className='m-3'>
