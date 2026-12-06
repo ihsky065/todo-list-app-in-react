@@ -34,7 +34,7 @@ function App() {
       onChange={(event) => setNewTodos(event.target.value)}
       value={newTodos} />
       <Button variant='primary' className='m-3' onClick={addTodos}>Add</Button>
-      <ListUpTodo todos={todos}/>
+      <ListUpTodo todos={todos} deleteTodo={deleteTodo}/>
     </div>
     </>
   )
